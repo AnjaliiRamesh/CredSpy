@@ -1,0 +1,688 @@
+/* ============================ */
+/* BankPage Premium CSS */
+/* Prefix: bp- */
+/* ============================ */
+
+.bp-bank-page {
+  font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f0f8ff;
+  color: #1f2937;
+  line-height: 1.6;
+}
+
+/* --- Loading & Error --- */
+.bp-loading,
+.bp-error-page {
+  text-align: center;
+  padding: 60px 20px;
+  font-size: 1.3rem;
+}
+
+.bp-error-page button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: linear-gradient(135deg, #3b82f6, #06b6d4);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.bp-error-page button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+/* --- Hero Section --- */
+.bp-bank-hero-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 60px 40px;
+  gap: 30px;
+  background: linear-gradient(120deg, #3b82f6, #6ee7b7);
+  border-radius: 20px;
+  color: #fff;
+}
+
+.bp-hero-left {
+  max-width: 600px;
+}
+
+.bp-hero-left h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.bp-hero-left p {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+}
+
+.bp-bank-hero-buttons button {
+  margin-right: 15px;
+  padding: 12px 25px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.bp-bank-hero-buttons button:first-child {
+  background: #fff;
+  color: #3b82f6;
+}
+
+.bp-bank-hero-buttons button:first-child:hover {
+  background: #f3f4f6;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.bp-bank-hero-buttons button:last-child {
+  background: linear-gradient(135deg, #3b82f6, #06b6d4);
+  color: #fff;
+}
+
+.bp-bank-hero-buttons button:last-child:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.bp-hero-right img {
+  max-width: 400px;
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  transition: transform 0.4s;
+}
+
+.bp-hero-right img:hover {
+  transform: scale(1.05);
+}
+
+/* --- Features Section --- */
+.bp-bank-features {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.bp-bank-features h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+}
+
+.bp-features-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+}
+
+.bp-feature-card {
+  background: #fff;
+  padding: 25px 20px;
+  width: 220px;
+  border-radius: 20px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+  transition: all 0.4s;
+}
+
+.bp-feature-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+.bp-feature-card span {
+  font-size: 2rem;
+}
+
+.bp-feature-card h3 {
+  margin-top: 12px;
+  font-size: 1.05rem;
+}
+
+.bp-feature-card p {
+  margin-top: 6px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* --- Cards Section --- */
+.bp-bank-cards {
+  padding: 60px 20px;
+}
+
+.bp-bank-cards h2 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+}
+
+.bp-no-cards {
+  text-align: center;
+  font-size: 1rem;
+  color: #555;
+}
+
+.bp-cards-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: space-between;
+}
+
+.bp-card-item {
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  width: calc(25% - 18px);
+  cursor: pointer;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+  transition: all 0.4s;
+  display: flex;
+  flex-direction: column;
+}
+
+.bp-card-item:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+.bp-card-image img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.4s;
+}
+
+.bp-card-item:hover .bp-card-image img {
+  transform: scale(1.1);
+}
+
+.bp-card-content {
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.bp-card-content h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.bp-card-content p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.bp-card-actions {
+  margin-top: 8px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.bp-compare-btn {
+  padding: 8px 14px;
+  border-radius: 10px;
+  border: none;
+  font-weight: 600;
+  background: linear-gradient(135deg, #3b82f6, #06b6d4);
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.bp-compare-btn.bp-selected {
+  background: #f97316;
+}
+
+.bp-compare-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+}
+
+.bp-view-btn {
+  padding: 8px 14px;
+  border-radius: 10px;
+  border: none;
+  font-weight: 600;
+  background: #fff;
+  color: #3b82f6;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.bp-view-btn:hover {
+  background: #f3f4f6;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+}
+
+/* --- Compare Popup --- */
+.bp-compare-popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.bp-compare-box {
+  background: #fff;
+  width: 90%;
+  max-width: 1000px;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  overflow-y: auto;
+  max-height: 90vh;
+}
+
+.bp-compare-box h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.bp-compare-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+
+.bp-compare-card {
+  background: #f9fafb;
+  padding: 20px;
+  border-radius: 15px;
+  width: calc(50% - 12px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+  transition: all 0.3s;
+}
+
+.bp-compare-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  transition: transform 0.3s;
+}
+
+.bp-compare-card:hover img {
+  transform: scale(1.05);
+}
+
+.bp-compare-card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 5px;
+}
+
+.bp-compare-card p {
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 8px;
+}
+
+.bp-compare-card ul {
+  list-style: none;
+  padding-left: 0;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.bp-compare-card li {
+  margin-bottom: 5px;
+}
+
+.bp-compare-actions {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.bp-reset-btn,
+.bp-close-btn {
+  padding: 10px 20px;
+  font-weight: 600;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.bp-reset-btn {
+  background: #f97316;
+  color: #fff;
+}
+
+.bp-reset-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+}
+
+.bp-close-btn {
+  background: #3b82f6;
+  color: #fff;
+}
+
+.bp-close-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+}
+
+/* ==================== */
+/* Responsive CSS */
+/* ==================== */
+
+@media (max-width: 1024px) {
+  .bp-card-item,
+  .bp-compare-card {
+    width: calc(50% - 12px);
+  }
+
+  .bp-bank-hero-section {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .bp-hero-right img {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .bp-card-item,
+  .bp-compare-card {
+    width: 100%;
+  }
+
+  .bp-features-grid,
+  .bp-compare-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .bp-feature-card {
+    width: 80%;
+    margin-bottom: 20px;
+  }
+}
+
+
+
+
+/* ============================ */
+/* Hero Section Updated */
+/* ============================ */
+.bp-bank-hero-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 60px 40px;
+  gap: 30px;
+  background: #e0f2fe; /* light blue */
+  border-radius: 20px;
+  color: #1f2937;
+}
+
+.bp-hero-left {
+  max-width: 600px;
+}
+
+.bp-bank-logo-wrapper {
+  width: 100px;
+  height: 100px;
+  margin-bottom: 15px;
+}
+
+.bp-bank-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* logo fits nicely inside box */
+  border-radius: 15px;
+  box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+  transition: transform 0.4s;
+}
+
+.bp-bank-logo:hover {
+  transform: scale(1.05);
+}
+
+.bp-hero-left h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.bp-hero-left p {
+  font-size: 1rem;
+  margin-bottom: 20px;
+  color: #334155;
+}
+
+.bp-bank-hero-buttons button {
+  margin-right: 15px;
+  padding: 10px 22px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.bp-bank-hero-buttons button:first-child {
+  background: #fff;
+  color: #3b82f6;
+}
+
+.bp-bank-hero-buttons button:first-child:hover {
+  background: #f3f4f6;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.bp-bank-hero-buttons button:last-child {
+  background: linear-gradient(135deg, #3b82f6, #06b6d4);
+  color: #fff;
+}
+
+.bp-bank-hero-buttons button:last-child:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.bp-hero-right {
+  max-width: 350px;
+  flex-shrink: 0;
+}
+
+.bp-hero-image {
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+  object-fit: cover;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  transition: transform 0.4s;
+}
+
+.bp-hero-image:hover {
+  transform: scale(1.03);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .bp-bank-hero-section {
+    flex-direction: column;
+    text-align: center;
+  }
+  .bp-hero-right {
+    max-width: 80%;
+    margin-top: 20px;
+  }
+}
+
+
+
+
+/* ============================ */
+/* Cards Section Premium CSS */
+/* Prefix: bp- */
+/* ============================ */
+
+.bp-bank-cards {
+  padding: 60px 20px;
+}
+
+.bp-bank-cards h2 {
+  font-size: 1.8rem;
+  margin-bottom: 25px;
+  color: #1e3a8a;
+  text-align: center;
+}
+
+.bp-cards-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: space-between;
+}
+
+.bp-card-item {
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  width: calc(25% - 18px);
+  cursor: pointer;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  transition: transform 0.4s, box-shadow 0.4s;
+  display: flex;
+  flex-direction: column;
+}
+
+.bp-card-item:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+/* Card Image Full Cover */
+.bp-card-image {
+  width: 100%;
+  height: 250px;
+  overflow: hidden;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.bp-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* full image visible */
+  object-position: center;
+  transition: transform 0.4s;
+}
+
+.bp-card-item:hover .bp-card-image img {
+  transform: scale(1.08);
+}
+
+/* Card Content */
+.bp-card-content {
+  padding: 15px 12px 20px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.bp-card-content h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1e3a8a;
+}
+
+.bp-card-content p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #374151;
+}
+
+.bp-card-actions {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+/* Compare Button */
+.bp-compare-btn {
+  flex: 1;
+  padding: 8px 12px;
+  border-radius: 12px;
+  border: none;
+  font-weight: 600;
+  background: linear-gradient(135deg, #3b82f6, #06b6d4);
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.bp-compare-btn.bp-selected {
+  background: #f97316;
+}
+
+.bp-compare-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+/* View Button */
+.bp-view-btn {
+  flex: 1;
+  padding: 8px 12px;
+  border-radius: 12px;
+  border: none;
+  font-weight: 600;
+  background: #fff;
+  color: #3b82f6;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.bp-view-btn:hover {
+  background: #f3f4f6;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+/* ============================ */
+/* Responsive Cards */
+/* ============================ */
+@media (max-width: 1024px) {
+  .bp-card-item {
+    width: calc(50% - 12px);
+  }
+}
+
+@media (max-width: 600px) {
+  .bp-card-item {
+    width: 100%;
+  }
+}

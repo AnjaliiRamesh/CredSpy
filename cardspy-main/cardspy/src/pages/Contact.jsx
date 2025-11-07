@@ -1,0 +1,85 @@
+
+
+
+
+import React, { useState, useRef } from "react";
+import emailjs from "@emailjs/browser";
+import "./Contact.css";
+
+const Contact = () => {
+  const form = useRef();
+  const [statusMessage, setStatusMessage] = useState("");
+
+  const sendEmail = (e) => {
+    e.preventDefault();
+
+    emailjs
+      .sendForm(
+        "service_bbhlv08", // 🔹 Replace with your EmailJS Service ID
+        "template_1f5xkv8", // 🔹 Replace with your EmailJS Template ID
+        form.current,
+        "jvUtqXoLYzuDtF9qc" // 🔹 Replace with your EmailJS Public Key
+      )
+      .then(
+        (result) => {
+          setStatusMessage("✅ Message sent successfully!");
+          form.current.reset();
+        },
+        (error) => {
+          setStatusMessage("❌ Failed to send message. Please try again later.");
+        }
+      );
+  };
+
+  return (
+    <section className="contact-section">
+      <div className="contact-container">
+        {/* Left Side - Info + Map */}
+        <div className="contact-info">
+          <h2>Get in Touch</h2>
+          <p>
+            Have questions, feedback, or partnership inquiries? Reach out to us —
+            we’d love to hear from you.
+          </p>
+
+          <div className="info-details">
+            <p>
+              📍 <strong>Address:</strong> Urban Tower, Sector 62, Gurugram, Haryana 122011
+            </p>
+            <p>📞 <strong>Phone:</strong> +91 9876543210</p>
+            <p>📧 <strong>Email:</strong> affiliate@credspy.com</p>
+          </div>
+
+          <div className="map-container">
+            <iframe
+              title="Affalliances Location"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3503.624129495384!2d77.09662157544691!3d28.441996493331327!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d19b4e12b0b8f%3A0xa3e2fcd0d3f5a70!2sUrban%20Tower%2C%20Sector%2062%2C%20Gurugram%2C%20Haryana%20122011!5e0!3m2!1sen!2sin!4v1730112479385!5m2!1sen!2sin"
+              width="100%"
+              height="250"
+              style={{ border: 0, borderRadius: "12px" }}
+              allowFullScreen=""
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+
+        {/* Right Side - Contact Form */}
+        <div className="contact-form">
+          <h2>Send a Message</h2>
+          <form ref={form} onSubmit={sendEmail}>
+            <input type="text" name="user_name" placeholder="Your Name" required />
+            <input type="email" name="user_email" placeholder="Your Email" required />
+            <input type="text" name="subject" placeholder="Subject" />
+            <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+          </form>
+          {statusMessage && <p className="status-msg">{statusMessage}</p>}
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default Contact;
+

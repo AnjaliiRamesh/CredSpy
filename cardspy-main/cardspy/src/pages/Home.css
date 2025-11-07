@@ -1,0 +1,836 @@
+/* 🌐 Global Styles */
+.homeblue-container {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(180deg, #e6f3ff 0%, #f8fbff 100%);
+  color: #003366;
+  overflow-x: hidden;
+}
+
+/* 🌟 Hero Section */
+.homeblue-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4rem 8%;
+  flex-wrap: wrap;
+  background: linear-gradient(135deg, #cce7ff, #f0f8ff);
+  border-bottom: 3px solid #b3dbff;
+}
+
+.homeblue-hero-content {
+  flex: 1;
+  min-width: 300px;
+}
+
+.homeblue-hero-content h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #004080;
+  margin-bottom: 1rem;
+}
+
+.homeblue-hero-content h1 span {
+  color: #007bff;
+}
+
+.homeblue-hero-content p {
+  font-size: 1.1rem;
+  color: #003366;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.homeblue-hero-buttons {
+  display: flex;
+  gap: 1rem;
+}
+
+.homeblue-btn-primary,
+.homeblue-btn-secondary {
+  padding: 0.8rem 1.5rem;
+  border: none;
+  font-weight: 600;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.homeblue-btn-primary {
+  background-color: #007bff;
+  color: white;
+}
+
+.homeblue-btn-primary:hover {
+  background-color: #005fcc;
+}
+
+.homeblue-btn-secondary {
+  background-color: white;
+  color: #007bff;
+  border: 2px solid #007bff;
+}
+
+.homeblue-btn-secondary:hover {
+  background-color: #007bff;
+  color: white;
+}
+
+.homeblue-hero-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  min-width: 300px;
+}
+
+.homeblue-hero-image img {
+  width: 90%;
+  max-width: 400px;
+  border-radius: 20px;
+  transition: transform 0.4s ease;
+}
+
+.homeblue-hero-image img:hover {
+  transform: scale(1.05);
+}
+
+/* 🔹 Section Title */
+.homeblue-section-title {
+  text-align: center;
+  font-size: 2rem;
+  margin: 3rem 0 2rem;
+  color: #004080;
+  font-weight: 700;
+}
+
+/* 💳 Category Section */
+.homeblue-category-section {
+  padding: 2rem 6%;
+}
+
+.homeblue-category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  justify-items: center;
+}
+
+.homeblue-category-card {
+  background: white;
+  border: 2px solid #cce7ff;
+  box-shadow: 0 4px 10px rgba(0, 123, 255, 0.1);
+  border-radius: 15px;
+  text-align: center;
+  padding: 1.5rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+  max-width: 220px;
+}
+
+.homeblue-category-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0, 123, 255, 0.25);
+}
+
+.homeblue-category-icon {
+  font-size: 2rem;
+  margin-bottom: 0.8rem;
+}
+
+.homeblue-category-card h3 {
+  color: #004080;
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.homeblue-category-card p {
+  color: #003366;
+  font-size: 0.9rem;
+}
+
+.homeblue-active {
+  border-color: #007bff;
+  background: #e6f3ff;
+}
+
+/* 🏦 Banks Section */
+.homeblue-banks-section {
+  padding: 2rem 6%;
+  background: linear-gradient(90deg, #f0f8ff, #e6f3ff);
+}
+
+.homeblue-banks-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1.5rem;
+  justify-items: center;
+}
+
+.homeblue-bank-card {
+  background: white;
+  border: 2px solid #cce7ff;
+  box-shadow: 0 3px 10px rgba(0, 123, 255, 0.1);
+  border-radius: 15px;
+  padding: 1rem;
+  text-align: center;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  width: 100%;
+  max-width: 180px;
+}
+
+.homeblue-bank-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0, 123, 255, 0.25);
+}
+
+.homeblue-bank-logo-container {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 0.5rem;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #f0f8ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.homeblue-bank-logo-container img {
+  width: 80%;
+  height: 80%;
+  object-fit: contain;
+}
+
+.homeblue-bank-name {
+  font-size: 0.95rem;
+  color: #004080;
+  font-weight: 600;
+}
+
+/* 💳 Popular Cards Section */
+.homeblue-popular-cards {
+  padding: 2rem 6%;
+}
+
+.homeblue-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.5rem;
+}
+
+.homeblue-card-item {
+  background: white;
+  border: 2px solid #cce7ff;
+  box-shadow: 0 4px 12px rgba(0, 123, 255, 0.1);
+  border-radius: 15px;
+  text-align: center;
+  padding: 1.2rem;
+  transition: all 0.3s ease;
+}
+
+.homeblue-card-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0, 123, 255, 0.25);
+}
+
+.homeblue-card-item img {
+  width: 80%;
+  height: 140px;
+  object-fit: contain;
+  margin-bottom: 1rem;
+}
+
+.homeblue-view-btn {
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.homeblue-view-btn:hover {
+  background: #005fcc;
+}
+
+/* 📰 News Section */
+.homeblue-news-section {
+  padding: 2rem 6%;
+  background: linear-gradient(135deg, #e6f3ff, #f9fbff);
+}
+
+.homeblue-news-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.homeblue-news-card {
+  background: white;
+  border: 2px solid #cce7ff;
+  border-radius: 15px;
+  box-shadow: 0 3px 10px rgba(0, 123, 255, 0.1);
+  padding: 1rem;
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.homeblue-news-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0, 123, 255, 0.25);
+}
+
+.homeblue-news-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: contain;
+  margin-bottom: 1rem;
+}
+
+.homeblue-news-card h3 {
+  color: #004080;
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.homeblue-news-card p {
+  font-size: 0.95rem;
+  color: #003366;
+}
+
+/* 🔥 Insights Section */
+.homeblue-insights {
+  padding: 2rem 6%;
+}
+
+.homeblue-insights-scroll {
+  display: flex;
+  overflow-x: auto;
+  gap: 1rem;
+  padding-bottom: 1rem;
+  scroll-behavior: smooth;
+}
+
+.homeblue-insight-card {
+  background: white;
+  border: 2px solid #cce7ff;
+  border-radius: 15px;
+  flex: 0 0 250px;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(0, 123, 255, 0.1);
+  transition: all 0.3s ease;
+  padding: 1rem;
+}
+
+.homeblue-insight-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0, 123, 255, 0.25);
+}
+
+.homeblue-insight-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: contain;
+  margin-bottom: 0.8rem;
+}
+
+.homeblue-insight-card h4 {
+  font-size: 1rem;
+  color: #004080;
+  margin-bottom: 0.4rem;
+}
+
+.homeblue-insight-card p {
+  font-size: 0.9rem;
+  color: #003366;
+}
+
+/* 📱 Responsive Design */
+@media (max-width: 1024px) {
+  .homeblue-hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .homeblue-hero-buttons {
+    justify-content: center;
+  }
+
+  .homeblue-category-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .homeblue-banks-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .homeblue-cards-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .homeblue-category-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .homeblue-banks-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .homeblue-cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .homeblue-section-title {
+    font-size: 1.6rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .homeblue-category-grid,
+  .homeblue-banks-grid,
+  .homeblue-cards-grid,
+  .homeblue-news-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .homeblue-hero-content h1 {
+    font-size: 1.8rem;
+  }
+
+  .homeblue-btn-primary,
+  .homeblue-btn-secondary {
+    padding: 0.6rem 1.2rem;
+    font-size: 0.9rem;
+  }
+}
+
+
+
+
+/* 💡 Latest Credit Card Insights Section */
+.homeblue-latest-insights {
+  padding: 3rem 6%;
+  background: linear-gradient(135deg, #f0f8ff, #e6f3ff);
+}
+
+.homeblue-insights-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.homeblue-insights-header h2 {
+  font-size: 2rem;
+  color: #004080;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.homeblue-insights-header p {
+  font-size: 1rem;
+  color: #003366;
+}
+
+.homeblue-insight-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.homeblue-insight-card {
+  background: white;
+  border: 2px solid #cce7ff;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 123, 255, 0.1);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+}
+
+.homeblue-insight-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0, 123, 255, 0.25);
+}
+
+.homeblue-insight-img {
+  width: 100%;
+  height: 160px;
+  overflow: hidden;
+  border-top-left-radius: 13px;
+  border-top-right-radius: 13px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #e6f3ff;
+}
+
+.homeblue-insight-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.homeblue-insight-content {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.homeblue-insight-content h3 {
+  font-size: 1.1rem;
+  color: #004080;
+  margin-bottom: 0.5rem;
+}
+
+.homeblue-insight-content p {
+  font-size: 0.95rem;
+  color: #003366;
+  flex-grow: 1;
+}
+
+.homeblue-insight-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1rem;
+}
+
+.homeblue-insight-date {
+  font-size: 0.85rem;
+  color: #007bff;
+  font-weight: 500;
+}
+
+.homeblue-insight-btn {
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 0.4rem 0.8rem;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.homeblue-insight-btn:hover {
+  background: #005fcc;
+}
+
+/* 📱 Responsive Latest Insights */
+@media (max-width: 1024px) {
+  .homeblue-insight-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .homeblue-insight-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .homeblue-insights-header h2 {
+    font-size: 1.6rem;
+  }
+
+  .homeblue-insights-header p {
+    font-size: 0.95rem;
+  }
+}
+
+
+
+
+
+
+/* 💳 Most Popular Credit Cards Section */
+.homeblue-popular-cards {
+  padding: 60px 5%;
+  background: #eaf4ff; /* soft light-blue background */
+  border-radius: 20px;
+  margin: 40px auto;
+}
+
+.homeblue-popular-cards .homeblue-section-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #0d47a1;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+/* Grid for cards */
+.homeblue-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  justify-items: center;
+}
+
+/* Individual card */
+.homeblue-card-item {
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(21, 101, 192, 0.15);
+  overflow: hidden;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  cursor: pointer;
+  width: 100%;
+  max-width: 280px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.homeblue-card-item:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(21, 101, 192, 0.3);
+}
+
+/* Card Image */
+.homeblue-card-image {
+  width: 100%;
+  padding: 20px;
+  background: linear-gradient(135deg, #bbdefb, #e3f2fd);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.homeblue-card-image img {
+  width: 120px;
+  height: auto;
+  object-fit: contain;
+  border-radius: 12px;
+  transition: transform 0.4s ease;
+}
+
+.homeblue-card-item:hover .homeblue-card-image img {
+  transform: scale(1.08);
+}
+
+/* Card Content */
+.homeblue-card-content {
+  padding: 20px;
+  text-align: center;
+}
+
+.homeblue-card-content h3 {
+  font-size: 1.2rem;
+  color: #0d47a1;
+  margin-bottom: 8px;
+  font-weight: 700;
+}
+
+.homeblue-card-content .homeblue-bank-name {
+  font-size: 0.95rem;
+  color: #1565c0;
+  margin-bottom: 15px;
+}
+
+.homeblue-view-btn {
+  background: #1565c0;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.homeblue-view-btn:hover {
+  background: #0d47a1;
+}
+
+/* Responsive tweaks */
+@media (max-width: 1024px) {
+  .homeblue-cards-grid {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .homeblue-popular-cards {
+    padding: 40px 3%;
+  }
+  .homeblue-card-item {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .homeblue-card-content h3 {
+    font-size: 1.1rem;
+  }
+  .homeblue-card-content .homeblue-bank-name {
+    font-size: 0.85rem;
+  }
+  .homeblue-view-btn {
+    font-size: 0.9rem;
+    padding: 8px 16px;
+  }
+}
+
+
+
+/* Card Image – Premium Floating Style */
+.homeblue-card-image {
+  width: 100%;
+  padding: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e3f2fd;
+  border-radius: 18px 18px 0 0;
+  position: relative;
+  overflow: visible; /* allow floating effect */
+}
+
+/* Floating card image */
+.homeblue-card-image img {
+  width: 130px;
+  height: auto;
+  object-fit: contain;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(21, 101, 192, 0.25);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  position: relative;
+  top: -20px; /* float slightly above the card */
+}
+
+.homeblue-card-item:hover .homeblue-card-image img {
+  transform: translateY(-5px) scale(1.1);
+  box-shadow: 0 12px 35px rgba(21, 101, 192, 0.35);
+}
+
+
+
+
+
+
+/* 🌟 Why Choose Us Section */
+.why-choose-us {
+  padding: 80px 5%;
+  background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+  border-radius: 20px;
+  margin: 40px auto;
+  text-align: center;
+  color: #0d47a1;
+}
+
+.why-choose-us .section-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.why-choose-us .section-subtitle {
+  font-size: 1.1rem;
+  color: #1565c0;
+  margin-bottom: 50px;
+}
+
+.choose-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+}
+
+.choose-card {
+  background: white;
+  padding: 30px 20px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(21, 101, 192, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.choose-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 30px rgba(21, 101, 192, 0.3);
+}
+
+.choose-icon {
+  background: #e3f2fd;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  margin: 0 auto 15px auto;
+}
+
+.choose-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.choose-card p {
+  font-size: 0.95rem;
+  color: #1e3a8a;
+}
+
+/* Suggestions Section */
+.suggestions {
+  margin-top: 60px;
+  text-align: center;
+}
+
+.suggestions h3 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.suggestions p {
+  font-size: 1rem;
+  color: #1565c0;
+  margin-bottom: 30px;
+}
+
+.suggestion-items {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.suggestion-card {
+  background: white;
+  padding: 20px 25px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(21, 101, 192, 0.2);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.suggestion-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(21, 101, 192, 0.25);
+}
+
+.suggestion-card span {
+  font-weight: 600;
+  color: #0d47a1;
+  font-size: 1rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .choose-grid {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  }
+
+  .suggestion-items {
+    gap: 15px;
+  }
+}
